@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Kaihong local toolbox module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Kaihong toolbox"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "开鸿工具箱"
+    }
+  ]
+}
