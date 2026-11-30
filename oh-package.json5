@@ -1,0 +1,10 @@
+{
+  "modelVersion": "26.0.0",
+  "name": "com.positive2007.toolbox",
+  "version": "1.0.0",
+  "description": "Local offline toolbox for KaihongOS x86 - text, encoding, conversion and generator utilities",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
